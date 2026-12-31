@@ -259,7 +259,7 @@
             "description": "Comercial con gran apetito visual-sonoro para taquerías y ofertas del día.",
             "encodingFormat": "audio/mpeg",
             "duration": "PT3M6S",
-            "contentUrl": "https://ramslipk.github.io/spots-jingles-mx/demos/audio/spot%20taqueria%20promo.mp3",
+            "contentUrl": "https://ramslipk.github.io/spots-jingles-mx/demos/audio/spot-taqueria-promo.mp3",
             "inLanguage": "es-MX"
           }
         },
@@ -272,7 +272,7 @@
             "description": "Locución elegante y moderna para salones de belleza, uñas y cuidado personal.",
             "encodingFormat": "audio/mpeg",
             "duration": "PT3M48S",
-            "contentUrl": "https://ramslipk.github.io/spots-jingles-mx/demos/audio/spot%20beauty.mp3",
+            "contentUrl": "https://ramslipk.github.io/spots-jingles-mx/demos/audio/spot-beauty.mp3",
             "inLanguage": "es-MX"
           }
         },
@@ -285,7 +285,7 @@
             "description": "Tono serio y confiable para asesores financieros, AFORE y servicios profesionales.",
             "encodingFormat": "audio/mpeg",
             "duration": "PT1M0S",
-            "contentUrl": "https://ramslipk.github.io/spots-jingles-mx/demos/audio/spot%20afore_3.mp3",
+            "contentUrl": "https://ramslipk.github.io/spots-jingles-mx/demos/audio/spot-afore.mp3",
             "inLanguage": "es-MX"
           }
         },
@@ -311,7 +311,7 @@
             "description": "Locución explosiva de arena con efectos épicos para funciones y carteleras de lucha libre.",
             "encodingFormat": "audio/mpeg",
             "duration": "PT48S",
-            "contentUrl": "https://ramslipk.github.io/spots-jingles-mx/demos/audio/spot%20luchas.mp3",
+            "contentUrl": "https://ramslipk.github.io/spots-jingles-mx/demos/audio/spot-luchas.mp3",
             "inLanguage": "es-MX"
           }
         },
@@ -369,7 +369,7 @@
   </script>
 
   <!-- Estilos Personalizados del Estudio -->
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=202702" />
 </head>
 
 <body class="bg-obsidian text-slate-100 font-sans antialiased selection:bg-champagne/30 selection:text-white overflow-x-hidden">
@@ -600,6 +600,7 @@
               id="hero-featured-player"
               data-audio-player="hero-spot-oficial"
               data-track-title="Spot Demo Oficial — Publicidad, Spots y Jingles MX"
+              data-duration="60.05"
               class="console-card rounded-3xl p-5 sm:p-6 lg:p-7"
             >
               <audio preload="metadata" src="demos/audio/spot-ads-oficial.mp3" data-audio-el></audio>
@@ -729,19 +730,18 @@
               Escucha nuestros demos reales por giro comercial
             </h2>
             <p class="mt-3 text-base sm:text-lg text-slate-400 leading-relaxed">
-              Filtra por categoría o busca tu giro. Todos los reproductores reproducen el archivo real de estudio y pausan automáticamente el audio anterior.
+              Filtra por categoría para escuchar el estilo ideal para tu negocio. Todos los reproductores usan el archivo real de estudio y pausan automáticamente el audio anterior.
             </p>
           </div>
           <div class="shrink-0">
             <p id="demo-results-summary" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slateStudio/80 border border-champagne/25 text-xs sm:text-sm font-medium text-champagne">
-              Mostrando 12 de 39 demos reales
+              Mostrando los 39 demos reales
             </p>
           </div>
         </div>
 
-        <!-- Barra Interactiva de Filtros y Búsqueda -->
-        <div class="mt-8 flex flex-col xl:flex-row xl:items-center justify-between gap-4" data-reveal data-reveal-delay="60">
-          <!-- Pestañas de Filtro por Categoría -->
+        <!-- Barra de Filtros por Categoría -->
+        <div class="mt-8" data-reveal data-reveal-delay="60">
           <div
             role="tablist"
             aria-label="Filtrar demos de audio por categoría"
@@ -826,42 +826,9 @@
               <span class="filter-tab-count" data-filter-count>3</span>
             </button>
           </div>
-
-          <!-- Buscador Rápido por Nombre o Giro -->
-          <div class="demo-search-wrap w-full xl:w-72 shrink-0">
-            <svg
-              class="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              aria-hidden="true"
-            >
-              <circle cx="11" cy="11" r="7" />
-              <path stroke-linecap="round" d="m20 20-3.5-3.5" />
-            </svg>
-            <input
-              id="demo-search-input"
-              type="search"
-              placeholder="Buscar giro (ej. taquería, estética)..."
-              aria-label="Buscar demos por nombre o giro"
-              autocomplete="off"
-              class="demo-search-input"
-            />
-            <button
-              id="demo-search-clear"
-              type="button"
-              aria-label="Limpiar búsqueda"
-              class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-lg text-slate-400 hover:text-white hover:bg-slate-700/70 flex items-center justify-center transition-colors"
-            >
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path stroke-linecap="round" d="M6 6l12 12M18 6 6 18" />
-              </svg>
-            </button>
-          </div>
         </div>
 
-        <!-- Grid Dinámico de Demos de Audio Reales (JS renderiza los 39 reproductores con <audio preload="metadata">) -->
+        <!-- Grid de 39 Demos de Audio Reales (Renderizados directamente en HTML) -->
         <div
           id="audio-demos-grid"
           role="tabpanel"
@@ -869,46 +836,2774 @@
           aria-label="Lista de demos de audio"
           class="mt-7 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5"
         >
-          <noscript>
-            <div class="col-span-full studio-card rounded-2xl p-6 text-slate-200">
-              <p class="font-semibold">Activa JavaScript para usar los filtros y reproductores interactivos, o escucha el demo principal:</p>
-              <audio controls preload="metadata" src="demos/audio/spot-ads-oficial.mp3" class="mt-4 w-full"></audio>
+          <article
+            class="studio-card demo-audio-card card-gold rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-ads-oficial"
+            data-track-title="Spot Demo Oficial — Publicidad, Spots y Jingles MX"
+            data-category="jingles"
+            data-duration="60.05"
+          >
+            <audio preload="metadata" src="demos/audio/spot-ads-oficial.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-goldWarm/15 border-champagne/40 text-champagne">
+                  Jingles y Demos Oficiales
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  1:00
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Spot Demo Oficial — Publicidad, Spots y Jingles MX
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Locución comercial persuasiva, música licenciada y masterización de estudio.
+              </p>
             </div>
-          </noscript>
-        </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars eq-gold is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-ads-oficial"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Spot Demo Oficial — Publicidad, Spots y Jingles MX"
+                  aria-pressed="false"
+                  class="play-btn play-btn-gold w-12 h-12 shrink-0 bg-goldWarm/15 border border-champagne/55 text-champagne hover:bg-goldWarm hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Spot Demo Oficial — Publicidad, Spots y Jingles MX"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-champagne">0:00</span>
+                    <span data-time-total>1:00</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
 
-        <!-- Estado vacío cuando la búsqueda no encuentra coincidencias -->
-        <div
-          id="demo-empty-state"
-          class="hidden mt-8 studio-card rounded-2xl p-8 text-center"
-        >
-          <p class="font-display font-bold text-lg text-white">No encontramos demos que coincidan con tu búsqueda</p>
-          <p class="mt-1.5 text-sm text-slate-400">
-            Prueba con otra palabra o solicita una muestra personalizada para tu giro por WhatsApp.
-          </p>
-          <button
-            id="demo-reset-filters-btn"
-            type="button"
-            class="mt-5 btn-champagne inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-xl text-sm font-semibold"
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-gi-a-joe"
+            data-track-title="Spot Comercial: GI A JOE"
+            data-category="perifoneo"
+            data-duration="55.22"
           >
-            <span>Mostrar todos los demos</span>
-          </button>
-        </div>
+            <audio preload="metadata" src="demos/audio/spot-gi-a-joe.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:55
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Spot Comercial: GI A JOE
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Locución enérgica y vendedora para tienda, ofertas y perifoneo callejero.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-gi-a-joe"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Spot Comercial: GI A JOE"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Spot Comercial: GI A JOE"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>0:55</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
 
-        <!-- Botón para Expandir / Compactar los 39 Demos en la pestaña "Todos" -->
-        <div id="toggle-all-demos-wrap" class="mt-8 flex justify-center">
-          <button
-            id="toggle-all-demos-btn"
-            type="button"
-            aria-expanded="false"
-            aria-controls="audio-demos-grid"
-            class="btn-champagne inline-flex items-center justify-center gap-2.5 min-h-[48px] px-7 py-3 rounded-2xl text-sm sm:text-base font-bold"
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-churros"
+            data-track-title="Spot Churros y Postres"
+            data-category="comida"
+            data-duration="82.34"
           >
-            <span data-toggle-label>Ver todos los demos (39)</span>
-            <svg data-toggle-icon class="w-4 h-4 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6" />
-            </svg>
-          </button>
+            <audio preload="metadata" src="demos/audio/spot-churros.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Comida y Restaurantes
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  1:22
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Spot Churros y Postres
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Dinámico, alegre y antojable para churrerías, postres y negocios locales.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-churros"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Spot Churros y Postres"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Spot Churros y Postres"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>1:22</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-beauty"
+            data-track-title="Beauty Salon — Imagen y Estilo"
+            data-category="servicios"
+            data-duration="228.26"
+          >
+            <audio preload="metadata" src="demos/audio/spot-beauty.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Belleza, Salud y Servicios
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  3:48
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Beauty Salon — Imagen y Estilo
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Locución elegante y moderna para salones de belleza, uñas y cuidado personal.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-beauty"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Beauty Salon — Imagen y Estilo"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Beauty Salon — Imagen y Estilo"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>3:48</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="baile-22-nov"
+            data-track-title="Gran Baile 22 de Noviembre"
+            data-category="eventos"
+            data-duration="64.25"
+          >
+            <audio preload="metadata" src="demos/audio/baile-22-nov-mezcla.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Eventos, Bailes y Radio
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  1:04
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Gran Baile 22 de Noviembre
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Impactante mezcla con efectos de cabina y potencia para bailes de feria y sonideros.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-baile-22-nov"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Gran Baile 22 de Noviembre"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Gran Baile 22 de Noviembre"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>1:04</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-taqueria-promo"
+            data-track-title="Taquería — Promoción Especial"
+            data-category="comida"
+            data-duration="185.86"
+          >
+            <audio preload="metadata" src="demos/audio/spot-taqueria-promo.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Comida y Restaurantes
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  3:05
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Taquería — Promoción Especial
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Comercial con gran apetito visual-sonoro para taquerías y ofertas del día.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-taqueria-promo"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Taquería — Promoción Especial"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Taquería — Promoción Especial"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>3:05</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-afore"
+            data-track-title="Asesoría AFORE — Finanzas y Trámites"
+            data-category="servicios"
+            data-duration="59.72"
+          >
+            <audio preload="metadata" src="demos/audio/spot-afore.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Belleza, Salud y Servicios
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:59
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Asesoría AFORE — Finanzas y Trámites
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Tono serio y confiable para asesores financieros, AFORE y servicios profesionales.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-afore"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Asesoría AFORE — Finanzas y Trámites"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Asesoría AFORE — Finanzas y Trámites"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>0:59</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-luchas"
+            data-track-title="Función de Lucha Libre"
+            data-category="eventos"
+            data-duration="48.09"
+          >
+            <audio preload="metadata" src="demos/audio/spot-luchas.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Eventos, Bailes y Radio
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:48
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Función de Lucha Libre
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Locución explosiva de arena con efectos épicos para funciones y carteleras de lucha libre.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-luchas"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Función de Lucha Libre"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Función de Lucha Libre"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>0:48</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-radio-la-atrevida"
+            data-track-title="Spot Radio La Atrevida"
+            data-category="eventos"
+            data-duration="53.93"
+          >
+            <audio preload="metadata" src="demos/audio/spot-radio-la-atrevida.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Eventos, Bailes y Radio
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:53
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Spot Radio La Atrevida
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Presencia profesional para estaciones de radio, programas y marcas consolidadas.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-radio-la-atrevida"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Spot Radio La Atrevida"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Spot Radio La Atrevida"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>0:53</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card card-gold rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="cortinilla-reventon-grupero"
+            data-track-title="Cortinilla Reventón Grupero"
+            data-category="eventos"
+            data-duration="18.58"
+          >
+            <audio preload="metadata" src="demos/audio/cortinilla-reventon-grupero.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-goldWarm/15 border-champagne/40 text-champagne">
+                  Eventos, Bailes y Radio
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:18
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Cortinilla Reventón Grupero
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Identificador con pegada, efectos de cabina y ritmo para programas y cabinas.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars eq-gold is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-cortinilla-reventon-grupero"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Cortinilla Reventón Grupero"
+                  aria-pressed="false"
+                  class="play-btn play-btn-gold w-12 h-12 shrink-0 bg-goldWarm/15 border border-champagne/55 text-champagne hover:bg-goldWarm hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Cortinilla Reventón Grupero"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-champagne">0:00</span>
+                    <span data-time-total>0:18</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card card-gold rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-estacion-juguetera-navidad"
+            data-track-title="La Estación Juguetera — Temporada"
+            data-category="perifoneo"
+            data-duration="84.98"
+          >
+            <audio preload="metadata" src="demos/audio/spot-la-estacion-juguetera-navidad.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-goldWarm/15 border-champagne/40 text-champagne">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  1:24
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                La Estación Juguetera — Temporada
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Spot festivo lleno de magia para jugueterías, promociones navideñas y Día de Reyes.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars eq-gold is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-estacion-juguetera-navidad"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir La Estación Juguetera — Temporada"
+                  aria-pressed="false"
+                  class="play-btn play-btn-gold w-12 h-12 shrink-0 bg-goldWarm/15 border border-champagne/55 text-champagne hover:bg-goldWarm hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de La Estación Juguetera — Temporada"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-champagne">0:00</span>
+                    <span data-time-total>1:24</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card card-gold rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-vg-audio"
+            data-track-title="Spot Comercial: VG Audio"
+            data-category="jingles"
+            data-duration="55.56"
+          >
+            <audio preload="metadata" src="demos/audio/spot-vg-audio.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-goldWarm/15 border-champagne/40 text-champagne">
+                  Jingles y Demos Oficiales
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:55
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Spot Comercial: VG Audio
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Producción con pegada para marcas de audio, sonido profesional y servicios técnicos.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars eq-gold is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-vg-audio"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Spot Comercial: VG Audio"
+                  aria-pressed="false"
+                  class="play-btn play-btn-gold w-12 h-12 shrink-0 bg-goldWarm/15 border border-champagne/55 text-champagne hover:bg-goldWarm hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Spot Comercial: VG Audio"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-champagne">0:00</span>
+                    <span data-time-total>0:55</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-chucherias"
+            data-track-title="Tienda de Chucherías y Novedades"
+            data-category="perifoneo"
+            data-duration="178.08"
+          >
+            <audio preload="metadata" src="demos/audio/spot-chucherias.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  2:58
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Tienda de Chucherías y Novedades
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Spot alegre y dinámico ideal para tiendas de novedades, regalos y perifoneo local.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-chucherias"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Tienda de Chucherías y Novedades"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Tienda de Chucherías y Novedades"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>2:58</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-cortinas"
+            data-track-title="Cortinas y Decoración para el Hogar"
+            data-category="perifoneo"
+            data-duration="166.45"
+          >
+            <audio preload="metadata" src="demos/audio/spot-cortinas.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  2:46
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Cortinas y Decoración para el Hogar
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Comercial persuasivo para ventas de cortinas, blancos y artículos del hogar.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-cortinas"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Cortinas y Decoración para el Hogar"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Cortinas y Decoración para el Hogar"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>2:46</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-hules-2"
+            data-track-title="Hules y Plásticos — Promoción"
+            data-category="perifoneo"
+            data-duration="119.07"
+          >
+            <audio preload="metadata" src="demos/audio/spot-hules-2.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  1:59
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Hules y Plásticos — Promoción
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Spot de alto alcance para venta de hules, plásticos y artículos prácticos.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-hules-2"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Hules y Plásticos — Promoción"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Hules y Plásticos — Promoción"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>1:59</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card card-gold rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-hules-navidad"
+            data-track-title="Hules y Plásticos — Edición Temporada"
+            data-category="perifoneo"
+            data-duration="189.1"
+          >
+            <audio preload="metadata" src="demos/audio/spot-hules-navidad.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-goldWarm/15 border-champagne/40 text-champagne">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  3:09
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Hules y Plásticos — Edición Temporada
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Campaña festiva con ambiente de temporada para impulsar ventas comerciales.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars eq-gold is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-hules-navidad"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Hules y Plásticos — Edición Temporada"
+                  aria-pressed="false"
+                  class="play-btn play-btn-gold w-12 h-12 shrink-0 bg-goldWarm/15 border border-champagne/55 text-champagne hover:bg-goldWarm hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Hules y Plásticos — Edición Temporada"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-champagne">0:00</span>
+                    <span data-time-total>3:09</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-jarcieria"
+            data-track-title="Jarciería y Artículos de Limpieza"
+            data-category="perifoneo"
+            data-duration="254.8"
+          >
+            <audio preload="metadata" src="demos/audio/spot-jarcieria.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  4:14
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Jarciería y Artículos de Limpieza
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Locución clara y vendedora para jarcierías, productos de limpieza y perifoneo.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-jarcieria"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Jarciería y Artículos de Limpieza"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Jarciería y Artículos de Limpieza"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>4:14</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-mochilas"
+            data-track-title="Venta de Mochilas y Regreso a Clases"
+            data-category="perifoneo"
+            data-duration="77.35"
+          >
+            <audio preload="metadata" src="demos/audio/spot-mochilas.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  1:17
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Venta de Mochilas y Regreso a Clases
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Comercial directo y dinámico para papelerías, mochilas y ofertas de temporada.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-mochilas"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Venta de Mochilas y Regreso a Clases"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Venta de Mochilas y Regreso a Clases"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>1:17</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-la-biznaga"
+            data-track-title="Comercial: La Biznaga"
+            data-category="perifoneo"
+            data-duration="185.6"
+          >
+            <audio preload="metadata" src="demos/audio/spot-la-biznaga.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  3:05
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Comercial: La Biznaga
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Producción llamativa para posicionar tu comercio local en perifoneo y redes.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-la-biznaga"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Comercial: La Biznaga"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Comercial: La Biznaga"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>3:05</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-los-dos-carnales-2"
+            data-track-title="Comercial: Los Dos Carnales"
+            data-category="perifoneo"
+            data-duration="126.56"
+          >
+            <audio preload="metadata" src="demos/audio/spot-los-dos-carnales-2.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  2:06
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Comercial: Los Dos Carnales
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Spot vendedor con locución profesional para negocio local y promociones.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-los-dos-carnales-2"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Comercial: Los Dos Carnales"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Comercial: Los Dos Carnales"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>2:06</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card card-gold rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-los-dos-carnales-navideno"
+            data-track-title="Los Dos Carnales — Especial Temporada"
+            data-category="perifoneo"
+            data-duration="228.08"
+          >
+            <audio preload="metadata" src="demos/audio/spot-los-dos-carnales-navideno.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-goldWarm/15 border-champagne/40 text-champagne">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  3:48
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Los Dos Carnales — Especial Temporada
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Spot festivo de temporada diseñado para atraer más clientes a tu negocio.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars eq-gold is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-los-dos-carnales-navideno"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Los Dos Carnales — Especial Temporada"
+                  aria-pressed="false"
+                  class="play-btn play-btn-gold w-12 h-12 shrink-0 bg-goldWarm/15 border border-champagne/55 text-champagne hover:bg-goldWarm hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Los Dos Carnales — Especial Temporada"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-champagne">0:00</span>
+                    <span data-time-total>3:48</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-carmelitas"
+            data-track-title="Comercial: Carmelitas"
+            data-category="perifoneo"
+            data-duration="221.91"
+          >
+            <audio preload="metadata" src="demos/audio/spot-carmelitas.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  3:41
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Comercial: Carmelitas
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Spot cálido y cercano listo para perifoneo local, WhatsApp y redes sociales.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-carmelitas"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Comercial: Carmelitas"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Comercial: Carmelitas"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>3:41</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-alisson"
+            data-track-title="Comercial: Alisson"
+            data-category="perifoneo"
+            data-duration="169.09"
+          >
+            <audio preload="metadata" src="demos/audio/spot-alisson.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Perifoneo y Ofertas
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  2:49
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Comercial: Alisson
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Locución fresca y atractiva pensada para negocios locales y promociones.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-alisson"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Comercial: Alisson"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Comercial: Alisson"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>2:49</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-elotes"
+            data-track-title="Elotes y Esquites — Spot Tradicional"
+            data-category="comida"
+            data-duration="211.8"
+          >
+            <audio preload="metadata" src="demos/audio/spot-elotes.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Comida y Restaurantes
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  3:31
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Elotes y Esquites — Spot Tradicional
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Locución sabrosa y llamativa para puestos de elotes, esquites y antojitos.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-elotes"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Elotes y Esquites — Spot Tradicional"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Elotes y Esquites — Spot Tradicional"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>3:31</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-elotes-fresco"
+            data-track-title="Elotes Frescos — Perifoneo Antojable"
+            data-category="comida"
+            data-duration="204.09"
+          >
+            <audio preload="metadata" src="demos/audio/spot-elotes-fresco.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Comida y Restaurantes
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  3:24
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Elotes Frescos — Perifoneo Antojable
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Versión fresca y rítmica ideal para perifoneo vespertino de elotes y antojitos.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-elotes-fresco"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Elotes Frescos — Perifoneo Antojable"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Elotes Frescos — Perifoneo Antojable"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>3:24</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-comida"
+            data-track-title="Cocina Económica y Comida Corrida"
+            data-category="comida"
+            data-duration="142.39"
+          >
+            <audio preload="metadata" src="demos/audio/spot-comida.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Comida y Restaurantes
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  2:22
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Cocina Económica y Comida Corrida
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Spot cálido y apetitoso para fondas, restaurantes y venta de comida diaria.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-comida"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Cocina Económica y Comida Corrida"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Cocina Económica y Comida Corrida"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>2:22</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-tortilleria"
+            data-track-title="Tortillería — Calidad y Sabor"
+            data-category="comida"
+            data-duration="178.65"
+          >
+            <audio preload="metadata" src="demos/audio/spot-tortilleria.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Comida y Restaurantes
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  2:58
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Tortillería — Calidad y Sabor
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Comercial cercano para tortillerías, molinos y venta de maíz tradicional.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-tortilleria"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Tortillería — Calidad y Sabor"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Tortillería — Calidad y Sabor"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>2:58</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-quesos"
+            data-track-title="Quesos Artesanales y Lácteos"
+            data-category="comida"
+            data-duration="196.86"
+          >
+            <audio preload="metadata" src="demos/audio/spot-quesos.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Comida y Restaurantes
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  3:16
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Quesos Artesanales y Lácteos
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Spot fresco y persuasivo para cremerías, queserías y productos de rancho.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-quesos"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Quesos Artesanales y Lácteos"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Quesos Artesanales y Lácteos"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>3:16</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-hydro-lechugas"
+            data-track-title="Hydro Lechugas — Frescura Hidropónica"
+            data-category="comida"
+            data-duration="54.99"
+          >
+            <audio preload="metadata" src="demos/audio/spot-hydro-lechugas.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Comida y Restaurantes
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:54
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Hydro Lechugas — Frescura Hidropónica
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Comercial limpio y moderno para verduras frescas y productos hidropónicos.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-hydro-lechugas"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Hydro Lechugas — Frescura Hidropónica"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Hydro Lechugas — Frescura Hidropónica"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>0:54</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-estetica"
+            data-track-title="Estética Profesional — Belleza Integral"
+            data-category="servicios"
+            data-duration="161.38"
+          >
+            <audio preload="metadata" src="demos/audio/spot-estetica.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Belleza, Salud y Servicios
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  2:41
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Estética Profesional — Belleza Integral
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Spot armonioso para estéticas, cortes, tintes y promociones de belleza.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-estetica"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Estética Profesional — Belleza Integral"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Estética Profesional — Belleza Integral"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>2:41</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-estudio-minely"
+            data-track-title="Estudio Minely — Belleza y Cuidado"
+            data-category="servicios"
+            data-duration="131.5"
+          >
+            <audio preload="metadata" src="demos/audio/spot-estudio-minely.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Belleza, Salud y Servicios
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  2:11
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Estudio Minely — Belleza y Cuidado
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Comercial profesional con estilo premium para estudios de belleza y servicios.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-estudio-minely"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Estudio Minely — Belleza y Cuidado"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Estudio Minely — Belleza y Cuidado"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>2:11</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-minely-fem"
+            data-track-title="Estudio Minely — Voz Femenina"
+            data-category="servicios"
+            data-duration="164.36"
+          >
+            <audio preload="metadata" src="demos/audio/spot-minely-fem.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Belleza, Salud y Servicios
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  2:44
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Estudio Minely — Voz Femenina
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Versión con locución femenina cercana, ideal para marcas de belleza y estética.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-minely-fem"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Estudio Minely — Voz Femenina"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Estudio Minely — Voz Femenina"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>2:44</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-fujikura"
+            data-track-title="Spot Institucional: Fujikura"
+            data-category="servicios"
+            data-duration="83.1"
+          >
+            <audio preload="metadata" src="demos/audio/spot-fujikura.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Belleza, Salud y Servicios
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  1:23
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Spot Institucional: Fujikura
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Locución corporativa y clara para empresas, industria y campañas de reclutamiento.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-fujikura"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Spot Institucional: Fujikura"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Spot Institucional: Fujikura"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>1:23</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-cristiano"
+            data-track-title="Mensaje y Comunidad Cristiana"
+            data-category="servicios"
+            data-duration="40.78"
+          >
+            <audio preload="metadata" src="demos/audio/spot-cristiano.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Belleza, Salud y Servicios
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:40
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Mensaje y Comunidad Cristiana
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Producción cálida y respetuosa para iglesias, campañas comunitarias y mensajes de fe.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-cristiano"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Mensaje y Comunidad Cristiana"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Mensaje y Comunidad Cristiana"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>0:40</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="presentacion-bad-boy"
+            data-track-title="Presentación Oficial: Bad Boy"
+            data-category="eventos"
+            data-duration="45.58"
+          >
+            <audio preload="metadata" src="demos/audio/presentacion-bad-boy.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Eventos, Bailes y Radio
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:45
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Presentación Oficial: Bad Boy
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Intro de alto impacto con efectos de cabina para agrupaciones y sonidos.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-presentacion-bad-boy"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Presentación Oficial: Bad Boy"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Presentación Oficial: Bad Boy"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>0:45</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="spot-grupo-norteno"
+            data-track-title="Spot Grupo Norteño"
+            data-category="eventos"
+            data-duration="57.34"
+          >
+            <audio preload="metadata" src="demos/audio/spot-grupo-norteno.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Eventos, Bailes y Radio
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:57
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Spot Grupo Norteño
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Comercial con sabor regional mexicano para contrataciones y presentaciones en vivo.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-spot-grupo-norteno"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Spot Grupo Norteño"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Spot Grupo Norteño"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>0:57</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="intro-transformistas-show"
+            data-track-title="Intro Espectáculo: Transformistas Show"
+            data-category="eventos"
+            data-duration="97.1"
+          >
+            <audio preload="metadata" src="demos/audio/intro-transformistas-show.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-cyanElectric/12 border-cyanElectric/30 text-cyanElectric">
+                  Eventos, Bailes y Radio
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  1:37
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Intro Espectáculo: Transformistas Show
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Apertura teatral y vibrante con ambientación de escenario para shows en vivo.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-intro-transformistas-show"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Intro Espectáculo: Transformistas Show"
+                  aria-pressed="false"
+                  class="play-btn w-12 h-12 shrink-0 bg-cyanElectric/15 border border-cyanElectric/50 text-cyanElectric hover:bg-cyanElectric hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-cyanElectric"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Intro Espectáculo: Transformistas Show"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-cyanElectric">0:00</span>
+                    <span data-time-total>1:37</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card card-gold rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="cuna-radio"
+            data-track-title="Cuña e Identificador de Radio"
+            data-category="eventos"
+            data-duration="18.42"
+          >
+            <audio preload="metadata" src="demos/audio/cuna-radio.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-goldWarm/15 border-champagne/40 text-champagne">
+                  Eventos, Bailes y Radio
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:18
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Cuña e Identificador de Radio
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Cuña breve y contundente lista para vestir estaciones, podcasts y transmisiones.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars eq-gold is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-cuna-radio"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Cuña e Identificador de Radio"
+                  aria-pressed="false"
+                  class="play-btn play-btn-gold w-12 h-12 shrink-0 bg-goldWarm/15 border border-champagne/55 text-champagne hover:bg-goldWarm hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Cuña e Identificador de Radio"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-champagne">0:00</span>
+                    <span data-time-total>0:18</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="studio-card demo-audio-card card-gold rounded-2xl p-5 flex flex-col justify-between"
+            data-audio-player="minely-cuna"
+            data-track-title="Cuña Cantada / Identificador Minely"
+            data-category="jingles"
+            data-duration="4.52"
+          >
+            <audio preload="metadata" src="demos/audio/minely-cuna.mp3" data-audio-el></audio>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold truncate bg-goldWarm/15 border-champagne/40 text-champagne">
+                  Jingles y Demos Oficiales
+                </span>
+                <span data-duration-badge class="shrink-0 text-[11px] font-mono text-slate-300 bg-obsidian/75 px-2 py-0.5 rounded-md border border-slate-800">
+                  0:04
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug">
+                Cuña Cantada / Identificador Minely
+              </h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Cápsula corta y memorable ideal para abrir o cerrar videos, estados y promos.
+              </p>
+            </div>
+            <div class="mt-4 pt-3.5 border-t border-slate-800/80">
+              <div class="eq-bars eq-gold is-idle mb-3" data-eq data-bars="16" aria-hidden="true"><span class="eq-bar" style="--i:0;height:22%"></span><span class="eq-bar" style="--i:1;height:39%"></span><span class="eq-bar" style="--i:2;height:56%"></span><span class="eq-bar" style="--i:3;height:35%"></span><span class="eq-bar" style="--i:4;height:52%"></span><span class="eq-bar" style="--i:5;height:31%"></span><span class="eq-bar" style="--i:6;height:48%"></span><span class="eq-bar" style="--i:7;height:27%"></span><span class="eq-bar" style="--i:8;height:44%"></span><span class="eq-bar" style="--i:9;height:23%"></span><span class="eq-bar" style="--i:10;height:40%"></span><span class="eq-bar" style="--i:11;height:57%"></span><span class="eq-bar" style="--i:12;height:36%"></span><span class="eq-bar" style="--i:13;height:53%"></span><span class="eq-bar" style="--i:14;height:32%"></span><span class="eq-bar" style="--i:15;height:49%"></span></div>
+              <div class="flex items-center gap-3">
+                <button
+                  id="play-minely-cuna"
+                  type="button"
+                  data-play-btn
+                  aria-label="Reproducir Cuña Cantada / Identificador Minely"
+                  aria-pressed="false"
+                  class="play-btn play-btn-gold w-12 h-12 shrink-0 bg-goldWarm/15 border border-champagne/55 text-champagne hover:bg-goldWarm hover:text-obsidian focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne"
+                >
+                  <svg data-icon-play class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l10.6-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14Z" />
+                  </svg>
+                  <svg data-icon-pause class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="4" width="4.5" height="16" rx="1.5" />
+                    <rect x="13.5" y="4" width="4.5" height="16" rx="1.5" />
+                  </svg>
+                </button>
+                <div class="flex-1 min-w-0">
+                  <div
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Progreso de Cuña Cantada / Identificador Minely"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    data-scrubber
+                    class="scrubber-track"
+                  >
+                    <div class="scrubber-rail">
+                      <div data-scrubber-fill class="scrubber-fill"></div>
+                      <div data-scrubber-thumb class="scrubber-thumb"></div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between text-[11px] font-mono text-slate-400">
+                    <span data-time-current class="text-champagne">0:00</span>
+                    <span data-time-total>0:04</span>
+                  </div>
+                </div>
+              </div>
+              <p data-audio-error class="hidden mt-2 text-xs text-amber-300">
+                No se pudo cargar este audio en este momento.
+              </p>
+            </div>
+          </article>
         </div>
 
         <!-- Cintillo CTA Complementario: Producción / Jingle a la Medida -->
@@ -1799,6 +4494,6 @@
     </div>
   </div>
 
-  <script src="js/app.js" defer></script>
+  <script src="js/app.js?v=202702" defer></script>
 </body>
 </html>
